@@ -1,0 +1,23 @@
+* {
+    font-family: sans-serif;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    color: white;
+}
+body {
+    margin: 0;
+}
+.spotlight {
+    position: relative;
+    display: block;
+    width: 960px;
+    height: 360px;
+    background-color: black;
+    background-size: cover;
+}
+.spotlight-link:active::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #00000020;
+}

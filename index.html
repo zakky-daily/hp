@@ -9,6 +9,7 @@
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="marquee.js"></script>
+  <script src="highlight.js"></script>
 
   <link rel="stylesheet" href="common.css">
   <link rel="stylesheet" href="style.css">
@@ -21,9 +22,18 @@
     <a href="artworks">制作物一覧</a>
   </header>
 
-  <div class="spotlights">
-    <iframe src="artworks/flyboard/spotlight.html" frameborder="0" class="spotlight-home"></iframe>
-    <iframe src="blogs/sekiya_niigata/spotlight.html" frameborder="0" class="spotlight-home"></iframe>
+  <div class="highlight">
+    <div class="viewport">
+      <div class="slides">
+        <iframe src="artworks/flyboard/spotlight.html" frameborder="0" class="spotlight"></iframe>
+        <iframe src="blogs/sekiya_niigata/spotlight.html" frameborder="0" class="spotlight"></iframe>
+      </div>
+      <div class="buttons">
+        <div class="button button-left"></div>
+        <div class="button button-enable button-right"></div>
+      </div>
+    </div>
+    <div class="markers"></div>
   </div>
 
   <div class="title">
@@ -50,7 +60,7 @@
       <a href="https://github.com/zakky-daily" target="_blank"><img src="logos/github.png"></a>
       <a href="https://qiita.com/zakky_daily" target="_blank"><img src="logos/qiita.png"></a>
     </div>
-    <div class="copyright">©︎ 2026 zakky-daily All rights reserved.</div>
+    <div class="copyright">©︎ 2025–present zakky-daily. All rights reserved.</div>
   </footer>
 </body>
 </html>

@@ -9,6 +9,7 @@
     color: white;
 }
 body {
+    display: flow-root;
     margin: 0 auto;
     width: 920px;
     background-color: black;
@@ -91,9 +92,9 @@ header a:hover {
 .breadcrumbs {
     display: flex;
     align-items: center;
-    margin: -2px 6px 4px 6px;
+    margin: -3px 6px 5px 6px;
 }
-.breadcrumbs .right-arrow {
+.breadcrumbs .right_arrow {
     margin: 0 6px;
     transform: translateX(1.5px);
     height: 14px;
@@ -106,9 +107,11 @@ header a:hover {
 /* スポットライト */
 .spotlight {
     display: block;
-    width: 920px;
-    height: 340px;
-    pointer-events: none;
+    width: 960px;
+    aspect-ratio: 8 / 3;
+    zoom: calc(920px / 960px);
+    outline: 1.5px solid rgba(0, 0, 0, 0.25);
+    outline-offset: -1.5px;
 }
 
 /* 作品 */
@@ -163,7 +166,7 @@ header a:hover {
 .docs-artwork .img_group {
     display: flex;
     justify-content: center;
-    gap: 12px;
+    gap: 8px;
     margin: 2.5em;
 }
 .docs-artwork p {
