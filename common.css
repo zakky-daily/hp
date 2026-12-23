@@ -181,13 +181,13 @@ header a:hover {
     border: solid 1px #606060;
 }
 .blog .title-blog {
-    margin: 9px 14px;
+    margin: 14px;
 }
 .blog .title-blog .label {
     font-size: 28px;
+    line-height: 1.2em;
 }
 .blog .title-blog .date {
-    margin-top: -2px;
     display: flex;
     align-items: center;
 }

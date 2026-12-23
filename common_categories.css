@@ -44,7 +44,7 @@
     pointer-events: none;
 }
 .categories .category .links .link:hover::after {
-    background-color: rgba(0, 0, 0, 0.20);
+    background-color: #ffffff14;
 }
 .categories .category .links .link .thumbnail {
     width: 172px;
