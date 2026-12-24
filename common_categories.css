@@ -61,7 +61,13 @@
     background-color: #292929;
 }
 .categories .category .links .link .label .title {
+    display: flex;
+    align-items: center;
     font-size: 26px;
+}
+.categories .category .links .link .label .title .external-link {
+    margin-left: 7px;
+    width: 22px;
 }
 .categories .category .links .link .label .message {
     color: #d8d8d8;
